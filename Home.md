@@ -1,5 +1,4 @@
-Welcome to the teaching wiki!
-# A Comprehensive Guide to Improving GCSE Maths & Science Outcomes
+# A Comprehensive Guide to Improving GCSE Maths & Science Outcomes**
 ## An Evidence-Based Implementation Manual for Educators and Leaders
 
 This guide synthesizes key findings from educational research and official UK reports, with a special focus on recommendations from **Ofsted's research reviews**. It is structured to provide universal, evidence-based principles first, followed by subject-specific applications for Mathematics and Science, including a detailed bank of classroom examples. Each point includes a detailed **Implementation Mechanism** to support practical application in the classroom and at a leadership level.
@@ -156,13 +155,27 @@ This section details how the universal principles are applied specifically withi
     3.  **Structured Discussion:** Use prompts that require students to use the target vocabulary (e.g., "Explain to your partner why this is an *equation* and not an *expression*.").
 *   **Classroom Example (OCR Topic N2: Prime Factors):** A teacher gives students the number 24 and asks: "Is 4 a factor or a prime factor of 24? Explain your reasoning to your partner." This forces students to use the terms "factor" and "prime factor" correctly and justify their definitions.
 
+#### 2.3 Developing Strategic Problem-Solvers
+*   **The Principle:** Explicitly teach problem-solving as a strategic skill, moving students beyond procedural application to strategic thinking.
+*   **Reasoning & Evidence:** The Ofsted Mathematics Report, "Coordinating mathematical success" (July 2023), notes that while curriculum planning is improving, "weaknesses in the teaching of mathematical problem-solving persist." This indicates a need to teach problem-solving 'heuristics' (general strategies) explicitly, rather than hoping students will acquire them through practice alone.
+*   **Implementation Mechanism:**
+    1.  **Introduce a Framework:** Explicitly teach a simple problem-solving framework like "See, Plan, Do, Check."
+    2.  **Model Heuristics:** When modelling solutions to complex problems, explicitly name the strategies you are using (e.g., "This looks complicated, so I'll **try a simpler case** first," or "I'm not sure where to start, so I'll **draw a diagram**," or "The question asks for the original price, so I will try to **work backwards**.").
+    3.  **Provide Non-Routine Problems:** Regularly include problems that are not simple repetitions of what was just taught, requiring students to select and combine strategies.
+    4.  **Encourage Justification of Strategy:** During class discussions, ask not just "What was the answer?" but "What strategy did you choose and why?".
+*   **Classroom Example (OCR GCSE - Multi-step problem):** A teacher presents a complex problem involving geometry and percentages. They model the "See, Plan, Do, Check" method:
+    *   **See:** "First, I'll read the question and underline the key information: 'right-angled triangle', 'area is 24cm²', 'increase the height by 10%'. The question asks for the 'new area'."
+    *   **Plan:** "My plan is: 1. Find the original height. 2. Calculate the new height. 3. Calculate the new area."
+    *   **Do:** The teacher executes the calculations on the board.
+    *   **Check:** "Does my answer make sense? The height increased, so the area should increase. My answer is bigger than 24, so it's reasonable."
+
 ### 3. Bank of Classroom Examples (OCR KS3 & GCSE Mathematics)
 
 #### Key Stage 3 Examples
 
 > **Example 1: Proportional Reasoning (KS3)**
 > *   **Principle:** Use of Representations & Addressing Misconceptions.
-> *   **Elaboration:** A common error is for students to use an incorrect additive strategy instead of a multiplicative one (e.g., "If it takes 1 person 10 minutes, it must take 2 people 20 minutes"). To address this, use a bar model representation. Draw a bar representing the total "work." For a recipe problem ("3 eggs for 12 cakes, how many for 20?"), draw a bar for 12 cakes, split it into 3 sections (one for each egg), showing each egg makes 4 cakes. Students can then see they need 5 of these sections (5 eggs) to make 20 cakes. This visual model makes the multiplicative relationship clear.
+> *   **Elaboration:** A common error is for students to use an incorrect additive strategy instead of a multiplicative one (e.g., "If it takes 1 person 10 minutes, it must take 2 people 20 minutes"). To address this, use a bar model representation. For a recipe problem ("3 eggs for 12 cakes, how many for 20?"), draw a bar for 12 cakes, split it into 3 sections (one for each egg), showing each egg makes 4 cakes. Students can then see they need 5 of these sections (5 eggs) to make 20 cakes. This visual model makes the multiplicative relationship clear.
 
 > **Example 2: Area of 2D Shapes (KS3)**
 > *   **Principle:** Inquiry-Based Learning & Use of Representations.
@@ -207,6 +220,15 @@ This section details the unique pedagogical approaches required for high-quality
     2.  **Model Scientific Writing:** Use a visualiser to model how to write a hypothesis, a method, or a conclusion, narrating the choice of language (e.g., "I am using the passive voice here to sound more objective...").
     3.  **Scaffold Extended Writing:** Provide writing frames and sentence starters for longer-form answers (e.g., 6-mark questions) to help students structure their arguments logically.
 *   **Classroom Example (AQA Physics - Energy):** Provide students with two short, accessible articles with opposing views on a new energy source (e.g., fracking). Ask them, in groups, to use different coloured highlighters to identify: 1) The scientific claims being made. 2) The evidence used to support those claims. 3) Any economic or political arguments. This teaches them to critically evaluate information and distinguish between scientific and non-scientific claims.
+
+#### 1.3 Prioritising Disciplinary Knowledge
+*   **The Principle:** Explicitly teach students about the nature and processes of science itself. This is distinct from teaching them scientific facts.
+*   **Reasoning & Evidence:** The Ofsted Science Report, "Finding the optimum" (Feb 2023), found that while schools were effective at teaching *substantive knowledge* (the facts), they were weaker on **disciplinary knowledge** (the 'how' of science). This includes understanding how scientific knowledge is generated, why practical procedures are designed as they are (e.g., fair testing), and how scientific models are used and revised. Teaching this creates more scientifically literate citizens.
+*   **Implementation Mechanism:**
+    1.  **Make the 'How' Explicit:** When conducting a practical, don't just focus on the result. Discuss *why* the method is valid. Ask: "Why was it important to control this variable?", "What is the uncertainty in this measurement and how could we reduce it?".
+    2.  **Use Historical Context:** Teach the story behind a discovery. Show how a scientific idea changed over time as new evidence became available.
+    3.  **Critique Claims:** Regularly present students with claims from media articles or advertisements and ask them to critique them from a scientific standpoint: "What is the evidence for this claim? Is it a correlation or a cause? Who funded this research?".
+*   **Classroom Example (AQA Chemistry - Atomic Structure):** When teaching the model of the atom, don't just present the modern Bohr model. Show the historical progression: from Dalton's solid sphere, to Thomson's 'plum pudding' model after discovering the electron, to Rutherford's nuclear model after the gold foil experiment. This explicitly teaches that scientific models are not 'truth' but are provisional and are refined or replaced when new evidence emerges that they cannot explain.
 
 ### 2. Using Models and Explanations
 
